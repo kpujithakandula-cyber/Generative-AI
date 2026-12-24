@@ -1,0 +1,18 @@
+﻿tenant:
+  domain_connections:
+    - Username-Password-Authentication
+
+mcp_servers:
+  calculator-protected:
+    name: Calculator Protected API
+    audience: http://localhost:3002/
+    organization: disabled
+
+    tools:
+      multiply:
+        mcp_capabilities:
+          - tool:multiply
+
+      divide:
+        mcp_capabilities:
+          - tool:divide
